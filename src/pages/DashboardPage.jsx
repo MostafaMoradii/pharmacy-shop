@@ -1,5 +1,5 @@
 import React from 'react';
-import { useStore } from '../store/useStore';
+import useStore from '../store/useStore';
 import { User, Package, ShoppingCart, TrendingUp } from 'lucide-react';
 
 const DashboardPage = () => {
