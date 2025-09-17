@@ -4,8 +4,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
+        'iran-sans': ['IRANSans', 'Vazir', 'Tahoma', 'Arial', 'sans-serif'],
         'vazir': ['Vazir', 'Tahoma', 'Arial', 'sans-serif'],
-        'iran-sans': ['IRANSans', 'Tahoma', 'Arial', 'sans-serif'],
       },
       colors: {
         primary: {

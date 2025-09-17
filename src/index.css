@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Vazir:wght@300;400;500;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/iran-sans@v5.0.0/dist/font-face.css');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -18,7 +19,7 @@
 }
 
 body {
-  font-family: 'Vazir', 'Tahoma', 'Arial', sans-serif;
+  font-family: 'IRANSans', 'Vazir', 'Tahoma', 'Arial', sans-serif;
   direction: rtl;
   text-align: right;
   background-color: #fafafa;
@@ -89,7 +90,7 @@ body {
 
 /* Persian number styling */
 .persian-numbers {
-  font-family: 'Vazir', sans-serif;
+  font-family: 'IRANSans', 'Vazir', sans-serif;
   font-variant-numeric: tabular-nums;
 }
 
